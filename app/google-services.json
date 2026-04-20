@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "478064371664",
+    "project_id": "aurnabscreast",
+    "storage_bucket": "aurnabscreast.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:478064371664:android:15c902545f135682bffbd5",
+        "android_client_info": {
+          "package_name": "com.aurnab.creast"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEL4pmlF7oI0xgLDP63CaOgnzwfPrbU_E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
